@@ -1,0 +1,37 @@
+[ {
+  "nombre" : "Ana García",
+  "edad" : 20,
+  "ciclo" : "DAM"
+}, {
+  "nombre" : "Mariana Pérez",
+  "edad" : 19,
+  "ciclo" : "DAM"
+}, {
+  "nombre" : "Carlos Rodríguez",
+  "edad" : 25,
+  "ciclo" : "ASIR"
+}, {
+  "nombre" : "Ana García",
+  "edad" : 20,
+  "ciclo" : "DAM"
+}, {
+  "nombre" : "Pedro López",
+  "edad" : 22,
+  "ciclo" : "DAW"
+}, {
+  "nombre" : "Mariana Pérez",
+  "edad" : 19,
+  "ciclo" : "DAM"
+}, {
+  "nombre" : "Carlos Rodríguez",
+  "edad" : 25,
+  "ciclo" : "ASIR"
+}, {
+  "nombre" : "PEPE AGILAR",
+  "edad" : 50,
+  "ciclo" : "DAW"
+}, {
+  "nombre" : "CARLOS",
+  "edad" : 30,
+  "ciclo" : "DAM"
+} ]
