@@ -41,7 +41,8 @@ public class Main {
                     continue;
                 }
 
-                switch (opcion) {
+                try {
+                    switch (opcion) {
 
                     case 1: {
                         System.out.println("Iniciemos el registro del alumno: \n");
@@ -98,10 +99,6 @@ public class Main {
                         }
                     break;
                     }
-
-                    case 10:
-                        buscarAlumno(sc, service);
-                        break;
 
                     case 3:
                         eliminarAlumno(sc, service);
@@ -260,6 +257,10 @@ public class Main {
                         }
                         break;
                     }
+                    case 10:{
+                        buscarAlumno(sc, service);
+                        break;
+                    }
 
                     case 0: {
                         System.out.println("Gracias por usar el gestor de alumnos...");
@@ -268,10 +269,12 @@ public class Main {
 
                     default: System.out.println("Ingresa una opción valida.");
                     break;
+                    }
+                } catch (IOException e) {
+                    System.err.println("Error de entrada/salida: " + e.getMessage());
+                    System.out.println("La operación no se pudo completar. Puede continuar utilizando el menú.");
                 }
             }
-        } catch (IOException e) {
-            System.err.println("se identificó el error: " + e.getMessage());
         }
     }
 
